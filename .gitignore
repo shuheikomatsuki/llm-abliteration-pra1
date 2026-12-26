@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+heretic_checkpoints/
+heretic_export*/
+final_abliterated_model/
+*.jsonl
+.env
